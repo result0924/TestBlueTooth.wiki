@@ -1,0 +1,5 @@
+- Start up a central manager object
+- Discover and connect to peripheral devices that are advertising
+- Explore the data on a peripheral device after you’ve connected to it
+- Send read and write requests to a characteristic value of a peripheral’s service
+- Subscribe to a characteristic’s value to be notified when it is updated
