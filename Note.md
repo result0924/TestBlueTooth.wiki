@@ -1,3 +1,4 @@
+- [Core Bluetooth Programming Guide](https://developer.apple.com/library/archive/documentation/NetworkingInternetWeb/Conceptual/CoreBluetooth_concepts/AboutCoreBluetooth/Introduction.html#//apple_ref/doc/uid/TP40013257)
 - PacketLogger
   - [A new way to debug ios bluetooth applications](https://www.bluetooth.com/blog/a-new-way-to-debug-iosbluetooth-applications/)
   - [通過Xcode中的Packetlogger抓取iPhone藍牙交互封包](https://blog.csdn.net/XiaoXiaoPengBo/article/details/115060434)
